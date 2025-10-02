@@ -1,0 +1,3 @@
+.nav-links{ display:flex; flex-wrap:wrap; gap:8px; }
+.nav-user{ color: var(--color-muted); font-size:.9rem; }
+.nav-session{ margin-left:auto; display:flex; align-items:center; gap:8px; }

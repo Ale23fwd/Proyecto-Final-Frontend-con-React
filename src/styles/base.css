@@ -1,0 +1,29 @@
+body{
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, "Helvetica Neue", Arial;
+  line-height: 1.5;
+}
+
+h1{ font-size: 1.8rem; margin-bottom: var(--space-4); }
+h3{ font-size: 1.2rem; margin: var(--space-4) 0 var(--space-2); }
+p{ margin: var(--space-2) 0; }
+small{ color: var(--color-muted); }
+blockquote{ margin: var(--space-2) 0; }
+
+a{ color: var(--primary); text-decoration: none; }
+a:hover{ text-decoration: underline; }
+
+button{
+  padding: 8px 14px; border-radius: var(--radius);
+  border: 1px solid var(--border); background: #fff; cursor: pointer;
+}
+button:disabled{ opacity: 0.6; cursor: not-allowed; }
+button.primary{ background: var(--primary); color: #fff; border-color: var(--primary); }
+button.primary:hover{ background: var(--primary-700); }
+
+input, select, textarea{
+  width: 100%; padding: 8px 10px; border: 1px solid var(--border);
+  border-radius: var(--radius); background: #fff;
+}
+label{ font-weight: 600; }

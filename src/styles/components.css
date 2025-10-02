@@ -1,0 +1,22 @@
+/* Bloques reutilizables */
+.section-block{ margin-top: var(--space-4); }
+.card{
+  background:#fff; border:1px solid var(--border);
+  border-radius:var(--radius); padding: var(--space-4);
+}
+.list{ display: grid; gap: var(--space-2); }
+.table-like li{ padding: 8px 10px; border-bottom: 1px solid var(--border); }
+
+.form{ background:#fff; border:1px solid var(--border); border-radius:var(--radius); padding: var(--space-4); }
+.form > div{ margin-bottom: var(--space-3); }
+.form-grid{ display:grid; gap: var(--space-3); }
+@media (min-width: 720px){
+  .form-grid-2{ display:grid; grid-template-columns: 1fr 1fr; gap: var(--space-4); }
+}
+
+.filtros{ display:flex; flex-wrap: wrap; gap: 10px; align-items: end; margin-bottom: var(--space-3); }
+.bloque{
+  background:#fff; border:1px solid var(--border); border-radius:var(--radius);
+  padding: var(--space-3); margin-top: var(--space-3);
+}
+.muted{ color: var(--color-muted); }
